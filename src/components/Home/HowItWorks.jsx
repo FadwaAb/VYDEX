@@ -1,5 +1,5 @@
-import { guarantees } from "../data/steps";
-import "../css/HowItWorks.css";
+import { guarantees } from "../../data/steps";
+import "../../css/Home/HowItWorks.css";
 
 export default function Guarantees() {
   return (

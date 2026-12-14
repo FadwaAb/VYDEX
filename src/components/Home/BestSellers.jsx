@@ -7,8 +7,8 @@ import {
   ShoppingCart,
   Check,
 } from "lucide-react";
-import { products } from "../data/products";
-import '../css/BestSellers.css';
+import { products } from "../../data/products";
+import "../../css/Home/BestSellers.css";
 
 export default function BestSellers() {
   const trackRef = useRef(null);

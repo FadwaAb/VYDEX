@@ -1,5 +1,5 @@
 import { Search, ShoppingCart, Menu, X } from "lucide-react";
-import "../css/Header.css";
+import "../../css/Home/Header.css";
 
 export default function Header({ onMenuClick, isSidebarOpen }) {
   return (

@@ -1,5 +1,5 @@
 import { MapPin, Phone, Mail, Clock, Navigation } from "lucide-react";
-import "../css/MapSection.css";
+import "../../css/Home/MapSection.css";
 
 export default function MapSection() {
   const mapUrl = "https://maps.google.com/maps?q=Casablanca+Maroc&t=&z=13&ie=UTF8&iwloc=&output=embed";

@@ -1,6 +1,6 @@
 import { ArrowRight } from "lucide-react";
-import { promoBanners } from "../data/promoBanners";
-import "../css/PromoBanners.css";
+import { promoBanners } from "../../data/promoBanners";
+import "../../css/Home/PromoBanners.css";
 
 export default function PromoBanners() {
   return (

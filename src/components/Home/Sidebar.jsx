@@ -4,11 +4,11 @@ import {
   MonitorCheck, HardDrive, Mouse, Wifi,
   Gamepad2, Tag, ChevronRight, X
 } from "lucide-react";
-import "../css/Sidebar.css";
-import logo from "../assets/logo1.png";
+import "../../css/Home/Sidebar.css";
+import logo from "../../assets/logo1.png";
 
 const categories = [
-  { label: "Laptops", icon: Laptop, hasArrow: true },
+  { label: "Laptops", icon: Laptop, hasArrow: true, page: "laptops" },
   { label: "Desktops", icon: Monitor },
   { label: "Accessoires", icon: Mouse },
   { label: "Composants", icon: Cpu },
@@ -20,7 +20,7 @@ const categories = [
   { label: "Gaming", icon: Gamepad2 },
 ];
 
-export default function Sidebar({ isOpen, onClose }) {
+export default function Sidebar({ isOpen, onClose, activePage, onNavigate }) {
   // Sedd bil Escape
   useEffect(() => {
     const handleEscape = (e) => {
@@ -55,7 +55,11 @@ export default function Sidebar({ isOpen, onClose }) {
           <img src={logo} alt="Vydex" className="sidebar__logo-img" />
         </div>
 
-        <button className="sidebar__home-btn" type="button">
+        <button
+          className={`sidebar__home-btn ${activePage !== "home" ? "sidebar__home-btn--inactive" : ""}`}
+          type="button"
+          onClick={() => onNavigate("home")}
+        >
           <Home size={18} />
           <span>Accueil</span>
         </button>
@@ -64,9 +68,13 @@ export default function Sidebar({ isOpen, onClose }) {
 
         <nav className="sidebar__nav">
           <ul>
-            {categories.map(({ label, icon: Icon, hasArrow }) => (
+            {categories.map(({ label, icon: Icon, hasArrow, page }) => (
               <li key={label}>
-                <button type="button" className="sidebar__nav-item">
+                <button
+                  type="button"
+                  className={`sidebar__nav-item ${page && page === activePage ? "sidebar__nav-item--active" : ""}`}
+                  onClick={page ? () => onNavigate(page) : undefined}
+                >
                   <Icon size={18} className="sidebar__nav-icon" />
                   <span>{label}</span>
                   {hasArrow && (

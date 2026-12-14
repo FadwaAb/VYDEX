@@ -12,9 +12,9 @@ import {
   FaYoutube,
 } from "react-icons/fa";
 
-import logo from "../assets/logo1.png";
-import { footerData } from "../data/footer";
-import "../css/Footer.css";
+import logo from "../../assets/logo1.png";
+import { footerData } from "../../data/footer";
+import "../../css/Home/Footer.css";
 
 export default function Footer() {
   const { description, quickLinks, categories, contact } = footerData;

@@ -10,8 +10,6 @@
   position: relative;
   height: 100vh;
   overflow-y: auto;
-  height: 100vh;
-  overflow-y: auto;
   padding: 16px;
   padding-bottom: 80px;
   box-sizing: border-box;
@@ -66,11 +64,20 @@
   font-weight: 600;
   cursor: pointer;
   margin-bottom: 20px;
-  transition: filter 0.15s ease;
+  transition: filter 0.15s ease, background 0.15s ease;
 }
 
 .sidebar__home-btn:hover {
   filter: brightness(0.96);
+}
+
+/* Accueil quand on est sur une autre page */
+.sidebar__home-btn--inactive {
+  background: transparent;
+}
+
+.sidebar__home-btn--inactive:hover {
+  background: #f6f7f9;
 }
 
 /* ===== LABEL SECTION ===== */
@@ -123,6 +130,19 @@
 .sidebar__nav-arrow {
   margin-left: auto;
   color: #b3b8c2;
+}
+
+/* Catégorie de la page affichée */
+.sidebar__nav-item--active,
+.sidebar__nav-item--active:hover {
+  background: #ffb700;
+  color: #16213e;
+  font-weight: 600;
+}
+
+.sidebar__nav-item--active .sidebar__nav-icon,
+.sidebar__nav-item--active .sidebar__nav-arrow {
+  color: #16213e;
 }
 
 .sidebar__badge {

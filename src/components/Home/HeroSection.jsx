@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { ArrowRight } from "lucide-react";
-import { slides, perks } from "../data/HeroSlides";   // ← mn fichier séparé
-import '../css/HeroSection.css';
+import { slides, perks } from "../../data/HeroSlides";   // ← mn fichier séparé
+import '../../css/Home/HeroSection.css';
 
 const AUTOPLAY_DELAY = 5000;
 

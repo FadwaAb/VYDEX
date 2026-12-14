@@ -1,6 +1,6 @@
 import { Zap, ArrowUpRight } from "lucide-react";
-import { topCategories } from "../data/categories";
-import "../css/TopCategories.css";
+import { topCategories } from "../../data/categories";
+import "../../css/Home/TopCategories.css";
 
 export default function TopCategories() {
   return (
